@@ -1,0 +1,76 @@
+<div class="card">
+    <p-table
+    #dt 
+    [value]="itemVendas()" 
+    [paginator]="true"
+    [rows]="5" 
+    [rowsPerPageOptions]="[5, 10]"
+    sortMode="multiple"
+    [globalFilterFields]="['id', 'nome', 'descricao', 'preco', 'categoria']"
+    selectionMode="single"
+    [(selection)]="produtoSelecionado"
+        >
+    <ng-template #caption>
+        <div class="flex">
+            <p>Produtos</p>    
+            <p-iconfield iconPosition="left" class="ml-auto">
+                <input pInputText type="text" (input)="dt.filterGlobal($event.target.value, 'contains')" placeholder="Search keyword" />
+            </p-iconfield>
+         </div>
+    </ng-template>
+    <ng-template #header>
+        <tr>
+            <th pSortableColumn="id">
+                <div class="flex items-center gap-2">
+                    ID
+                    <p-sortIcon field="id" />
+                </div>
+            </th>
+            <th pSortableColumn="nome">
+                <div class="flex items-center gap-2">
+                    NOME
+                    <p-sortIcon field="nome" />
+                </div>
+            </th>
+            <th pSortableColumn="preco">
+                <div class="flex items-center gap-2">
+                    PRECO 
+                    <p-sortIcon field="preco"></p-sortIcon>
+                </div>
+            </th>
+            <th pSortableColumn="categoria">
+                <div> 
+                    CATEGORIA
+                    <p-sortIcon field="categoria"></p-sortIcon>
+                </div>
+            </th>
+        </tr>
+        <tr>
+            <th>
+                <p-columnFilter type="text" field="id" placeholder="Escreva"></p-columnFilter>
+            </th>
+            <th>
+                <p-columnFilter type="text" field="nome" placeholder="Escreva"></p-columnFilter>
+            </th>
+            <th>
+                <p-columnFilter type="text" field="preco" placeholder="Escreva"></p-columnFilter>
+            </th>
+            <th>
+                <p-columnFilter type="text" field="categoria" placeholder="Escreva"></p-columnFilter>
+            </th>
+           
+        </tr>
+    </ng-template>
+    <ng-template let-produto  let-index #body>
+        <tr [pSelectableRow]="produto" [pSelectableRowIndex]="index">
+            <td>{{produto.id}}</td>
+            <td>{{produto.nome}}</td>
+            <td>{{produto.preco}}</td>
+            <td>{{produto.categoria}}</td>
+        </tr>
+    </ng-template>
+</p-table>
+</div>
+<div style="display: flex; flex-direction: center; justify-content: center;">
+    <p-button label="Deletar Produto" (onClick)="excluirItem()" severity="success"></p-button> 
+</div>

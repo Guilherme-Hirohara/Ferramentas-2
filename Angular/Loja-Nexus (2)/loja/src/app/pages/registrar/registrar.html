@@ -1,0 +1,29 @@
+
+<form [formGroup]="form">
+<div style="display: flex; flex-wrap: wrap; align-content: center; justify-content: center;" class="card">
+    <div style="display: flex; flex-direction: column; align-items: center;">
+        <div style="margin: 10px;"> 
+        <label style="font-size: large;">REGISTRAR</label>
+    </div>
+    <div style="margin: 10px">
+        <div>
+            <label style="text-align: center;">Email</label>
+        </div>
+        <input type="text" pInputText formControlName="email">
+    </div>
+    <div style="margin: 10px">
+        <div>
+            <label style="text-align: center;">Password</label>
+        </div>
+        <input type="password" pInputText formControlName="password">
+    </div>
+    <div style="margin: 10px">
+        <div>
+            <label style="text-align: center;">Confirm Password</label>
+        </div>
+        <input type="password" pInputText formControlName="passwordConfirm">
+    </div>
+    <p-button label="Registrar" (onClick)="registrar()"></p-button>
+</div>
+</div>    
+</form>

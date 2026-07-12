@@ -1,0 +1,30 @@
+<div id="div-principal">
+    <form [formGroup]="form" (ngSubmit)="executar()">
+        <div>
+            <label>
+                Nome:
+                <input formControlName="nome">
+            </label>
+        </div>
+        
+        <div>
+        <label>
+            Email: 
+            <input formControlName="email"> 
+        </label>
+    </div>
+    <button type="submit">Salvar</button>   
+    
+    @if(form.controls.nome.errors && form.controls.nome.touched){
+        @if(form.controls.nome.errors['required']){  <!--Serve para ver se o campo nome foi colocado algum valor
+                                                        form.controls.nome.erros -> verifica se no campo nome há erros-->
+            <p>O nome é obrigatório</p>
+        }
+        @if(form.controls.nome.errors['minlength'] && form.controls.email.touched){ <!--Serve para ver se o campo nome tem no minimo 5 caracteres, no nosso caso-->
+            <p>Informar pelo menos 5 caracteres</p>
+        }
+    }
+
+    <p>{{form.value | json}}</p>
+</form>
+</div>

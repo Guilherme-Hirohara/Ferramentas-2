@@ -1,0 +1,369 @@
+{
+  "users": [
+    {
+      "email": "guilherme@email.com",
+      "password": "$2a$10$M5sYRacg1uvqolpnoHjoNut2r/rqq3EgFmoGfBx0TJVrh0.hyaiMS",
+      "id": 1
+    },
+    {
+      "email": "gabriel@email.com",
+      "password": "$2a$10$6rac/l4nCVW6ePaTBx9MJOxilU0rGRDimh5coAxstlD3Twz221Hsu",
+      "id": 2
+    },
+    {
+      "email": "teste@email.com",
+      "password": "$2a$10$98XOT2RWHeD0BXy8ebnfEOOBLKYSnYRSQ.ROxMHBh/koAavicxRMa",
+      "id": 3
+    },
+    {
+      "email": "email@gmail.com",
+      "password": "$2a$10$TcsP.afnLWmKjcxgIBSale/DjCZCC/xXH/QSmkNwEbPGCgU8nH4L6",
+      "id": 4
+    }
+  ],
+  "produtos": [
+    {
+      "id": 2,
+      "nome": "Notebook Ultra X",
+      "descricao": "Notebook leve e potente com processador Intel Core i7, 16GB de RAM e SSD de 512GB. Ideal para trabalho e jogos.",
+      "preco": 4899.9,
+      "categoria": "Informática"
+    },
+    {
+      "id": 3,
+      "nome": "Smart TV 55\" 4K",
+      "descricao": "Televisão Smart de 55 polegadas com resolução 4K, HDR10+ e assistente de voz integrado.",
+      "preco": 2799,
+      "categoria": "Eletrônicos"
+    },
+    {
+      "id": 4,
+      "nome": "Fone de Ouvido Bluetooth SoundMax",
+      "descricao": "Fones de ouvido sem fio com cancelamento de ruído ativo, graves profundos e até 30 horas de bateria.",
+      "preco": 459.9,
+      "categoria": "Eletrônicos"
+    },
+    {
+      "id": 5,
+      "nome": "Smartwatch Fit 3",
+      "descricao": "Relógio inteligente com monitoramento de frequência cardíaca, rastreamento de sono e mais de 20 modos esportivos.",
+      "preco": 899,
+      "categoria": "Eletrônicos"
+    },
+    {
+      "id": 6,
+      "nome": "Tablet Pro 11",
+      "descricao": "Tablet com tela de 11 polegadas, suporte para caneta stylus e bateria de 8000mAh para o dia todo.",
+      "preco": 2199,
+      "categoria": "Informática"
+    },
+    {
+      "id": 7,
+      "nome": "Câmera Mirrorless Z50",
+      "descricao": "Câmera digital com sensor APS-C de 20.9MP, gravação em 4K e foco automático rápido.",
+      "preco": 5499,
+      "categoria": "Eletrônicos"
+    },
+    {
+      "id": 8,
+      "nome": "Drone SkyView",
+      "descricao": "Drone compacto com câmera 4K, estabilização de 3 eixos e alcance de até 5km.",
+      "preco": 3299,
+      "categoria": "Eletrônicos"
+    },
+    {
+      "id": 9,
+      "nome": "Roteador Wi-Fi 6 Plus",
+      "descricao": "Roteador de alta velocidade com tecnologia Wi-Fi 6, ideal para casas grandes e múltiplos dispositivos.",
+      "preco": 599,
+      "categoria": "Informática"
+    },
+    {
+      "id": 10,
+      "nome": "Caixa de Som Portátil Bass",
+      "descricao": "Caixa de som Bluetooth à prova d'água com som estéreo de 20W e bateria para 12 horas de música.",
+      "preco": 349.9,
+      "categoria": "Eletrônicos"
+    },
+    {
+      "id": 11,
+      "nome": "Geladeira Frost Free 400L",
+      "descricao": "Refrigerador de 400 litros com tecnologia Frost Free, painel digital e compartimento extra frio.",
+      "preco": 3199,
+      "categoria": "Eletrodomésticos"
+    },
+    {
+      "id": 12,
+      "nome": "Fogão 4 Bocas Inox",
+      "descricao": "Fogão a gás com 4 bocas, acabamento em aço inox e forno com iluminação interna.",
+      "preco": 899.9,
+      "categoria": "Eletrodomésticos"
+    },
+    {
+      "id": 13,
+      "nome": "Micro-ondas 30L",
+      "descricao": "Forno micro-ondas de 30 litros com diversas receitas pré-programadas e função tira odor.",
+      "preco": 649,
+      "categoria": "Eletrodomésticos"
+    },
+    {
+      "id": 14,
+      "nome": "Liquidificador Turbo",
+      "descricao": "Liquidificador potente com 1200W, copo de vidro de 2L e 6 lâminas de aço inox.",
+      "preco": 199.9,
+      "categoria": "Eletrodomésticos"
+    },
+    {
+      "id": 15,
+      "nome": "Cafeteira Expresso Automática",
+      "descricao": "Cafeteira para cápsulas com design compacto, pressão de 15 bar e reservatório de 1L.",
+      "preco": 499,
+      "categoria": "Eletrodomésticos"
+    },
+    {
+      "id": 16,
+      "nome": "Aspirador de Pó Robô",
+      "descricao": "Aspirador robô inteligente que varre, aspira e passa pano, com retorno automático à base.",
+      "preco": 1299,
+      "categoria": "Eletrodomésticos"
+    },
+    {
+      "id": 17,
+      "nome": "Ventilador de Coluna Silencioso",
+      "descricao": "Ventilador de coluna ajustável, 40cm de diâmetro e modo ultra silencioso para noites tranquilas.",
+      "preco": 229,
+      "categoria": "Eletrodomésticos"
+    },
+    {
+      "id": 18,
+      "nome": "Ar-Condicionado Split 12000 BTUs",
+      "descricao": "Ar-condicionado com tecnologia Inverter, economia de energia e filtro anti-bactéria.",
+      "preco": 1899,
+      "categoria": "Eletrodomésticos"
+    },
+    {
+      "id": 19,
+      "nome": "Batedeira Planetária",
+      "descricao": "Batedeira planetária com tigela de inox de 5L, 10 velocidades e 3 tipos de batedores.",
+      "preco": 749.9,
+      "categoria": "Eletrodomésticos"
+    },
+    {
+      "id": 20,
+      "nome": "Air Fryer 4L",
+      "descricao": "Fritadeira elétrica sem óleo de 4 litros, com controle de temperatura e timer de 60 minutos.",
+      "preco": 399,
+      "categoria": "Eletrodomésticos"
+    },
+    {
+      "id": 21,
+      "nome": "Camiseta de Algodão Básica",
+      "descricao": "Camiseta unissex 100% algodão, manga curta e gola careca. Confortável para o dia a dia.",
+      "preco": 49.9,
+      "categoria": "Vestuário"
+    },
+    {
+      "id": 22,
+      "nome": "Calça Jeans Slim",
+      "descricao": "Calça jeans masculina com modelagem slim, tecido com elastano para maior conforto.",
+      "preco": 129.9,
+      "categoria": "Vestuário"
+    },
+    {
+      "id": 23,
+      "nome": "Tênis Esportivo Runner",
+      "descricao": "Tênis leve e respirável, ideal para corridas leves e caminhadas diárias. Solado com absorção de impacto.",
+      "preco": 249.9,
+      "categoria": "Vestuário"
+    },
+    {
+      "id": 24,
+      "nome": "Jaqueta Corta-Vento",
+      "descricao": "Jaqueta impermeável e corta-vento, com capuz ajustável e bolsos com zíper.",
+      "preco": 179,
+      "categoria": "Vestuário"
+    },
+    {
+      "id": 25,
+      "nome": "Boné Aba Curva",
+      "descricao": "Boné clássico de aba curva, com fechamento ajustável e bordado frontal.",
+      "preco": 39.9,
+      "categoria": "Vestuário"
+    },
+    {
+      "id": 26,
+      "nome": "Relógio Analógico Clássico",
+      "descricao": "Relógio de pulso com pulseira de couro autêntico, mostrador minimalista e resistente à água (3ATM).",
+      "preco": 199,
+      "categoria": "Acessórios"
+    },
+    {
+      "id": 27,
+      "nome": "Óculos de Sol Aviador",
+      "descricao": "Óculos de sol estilo aviador com lentes polarizadas e proteção UV400.",
+      "preco": 149.9,
+      "categoria": "Acessórios"
+    },
+    {
+      "id": 28,
+      "nome": "Mochila Urbana",
+      "descricao": "Mochila resistente à água com compartimento acolchoado para notebook de até 15.6 polegadas.",
+      "preco": 189,
+      "categoria": "Acessórios"
+    },
+    {
+      "id": 29,
+      "nome": "Cinto de Couro Reversível",
+      "descricao": "Cinto de couro legítimo que pode ser usado dos dois lados (preto e marrom), com fivela metálica.",
+      "preco": 79.9,
+      "categoria": "Acessórios"
+    },
+    {
+      "id": 30,
+      "nome": "Kit 3 Pares de Meias",
+      "descricao": "Kit contendo 3 pares de meias esportivas de cano médio, feitas com algodão penteado.",
+      "preco": 29.9,
+      "categoria": "Vestuário"
+    },
+    {
+      "id": 31,
+      "nome": "Bola de Futebol Oficial",
+      "descricao": "Bola de campo com costura reforçada e peso oficial, aprovada para torneios.",
+      "preco": 119.9,
+      "categoria": "Esportes"
+    },
+    {
+      "id": 32,
+      "nome": "Raquete de Tênis Pro",
+      "descricao": "Raquete leve em fibra de carbono, oferecendo excelente controle e potência para jogadores intermediários.",
+      "preco": 599,
+      "categoria": "Esportes"
+    },
+    {
+      "id": 33,
+      "nome": "Bicicleta Mountain Bike Aro 29",
+      "descricao": "Bicicleta com quadro de alumínio, aro 29, freios a disco e 21 marchas.",
+      "preco": 1499,
+      "categoria": "Esportes"
+    },
+    {
+      "id": 34,
+      "nome": "Esteira Ergométrica Dobrável",
+      "descricao": "Esteira elétrica com velocidade até 14 km/h, painel em LCD e sistema de amortecimento.",
+      "preco": 2199,
+      "categoria": "Esportes"
+    },
+    {
+      "id": 35,
+      "nome": "Kit Halteres 10kg",
+      "descricao": "Conjunto de halteres de ferro fundido com revestimento emborrachado para treinos em casa.",
+      "preco": 149,
+      "categoria": "Esportes"
+    },
+    {
+      "id": 36,
+      "nome": "Corda de Pular Ajustável",
+      "descricao": "Corda de pular em aço revestido com PVC, rolamentos rápidos e pegadores ergonômicos.",
+      "preco": 35.9,
+      "categoria": "Esportes"
+    },
+    {
+      "id": 37,
+      "nome": "Capacete de Ciclismo",
+      "descricao": "Capacete aerodinâmico com múltiplas entradas de ar e ajuste traseiro em disco.",
+      "preco": 129.9,
+      "categoria": "Esportes"
+    },
+    {
+      "id": 38,
+      "nome": "Garrafa Térmica de Inox 1L",
+      "descricao": "Garrafa térmica com parede dupla a vácuo, mantém bebidas geladas por 24h ou quentes por 12h.",
+      "preco": 89.9,
+      "categoria": "Esportes"
+    },
+    {
+      "id": 39,
+      "nome": "Tapete de Yoga em EVA",
+      "descricao": "Tapete macio, antiderrapante e lavável. Medidas: 170cm x 60cm.",
+      "preco": 59.9,
+      "categoria": "Esportes"
+    },
+    {
+      "id": 40,
+      "nome": "Luvas de Treino",
+      "descricao": "Luvas com proteção reforçada nas palmas para levantamento de peso e calistenia.",
+      "preco": 45,
+      "categoria": "Esportes"
+    },
+    {
+      "id": 41,
+      "nome": "Caderno Universitário 10 Matérias",
+      "descricao": "Caderno espiral com capa dura, folhas pautadas e bolsa plástica interna. 200 folhas.",
+      "preco": 25.9,
+      "categoria": "Papelaria"
+    },
+    {
+      "id": 42,
+      "nome": "Kit Canetas Esferográficas (Azul, Preta e Vermelha)",
+      "descricao": "Kit com 3 canetas de ponta média 1.0mm, escrita macia e sem falhas.",
+      "preco": 9.9,
+      "categoria": "Papelaria"
+    },
+    {
+      "id": 43,
+      "nome": "Estojo Escolar Duplo",
+      "descricao": "Estojo com dois compartimentos com zíper, amplo espaço para lápis, canetas e acessórios.",
+      "preco": 39.9,
+      "categoria": "Papelaria"
+    },
+    {
+      "id": 44,
+      "nome": "Luminária de Mesa LED",
+      "descricao": "Luminária articulável com 3 níveis de intensidade de luz e controle por toque.",
+      "preco": 89.9,
+      "categoria": "Casa"
+    },
+    {
+      "id": 45,
+      "nome": "Quadro Decorativo Abstrato",
+      "descricao": "Quadro com impressão em tela canvas e moldura de madeira, tamanho 60x40cm.",
+      "preco": 119,
+      "categoria": "Casa"
+    },
+    {
+      "id": 46,
+      "nome": "Vaso de Cerâmica Minimalista",
+      "descricao": "Vaso decorativo fosco, ideal para flores secas ou decoração de centro de mesa.",
+      "preco": 55,
+      "categoria": "Casa"
+    },
+    {
+      "id": 47,
+      "nome": "Almofada de Veludo",
+      "descricao": "Capa de almofada em veludo cotele, zíper invisível. Tamanho 45x45cm.",
+      "preco": 35,
+      "categoria": "Casa"
+    },
+    {
+      "id": 48,
+      "nome": "Cobertor de Microfibra Casal",
+      "descricao": "Cobertor leve, antialérgico e super macio, perfeito para todas as estações.",
+      "preco": 109.9,
+      "categoria": "Casa"
+    },
+    {
+      "id": 49,
+      "nome": "Jogo de Toalhas 5 Peças",
+      "descricao": "Jogo em 100% algodão contendo 2 toalhas de banho, 2 de rosto e 1 de piso. Alta absorção.",
+      "preco": 149.9,
+      "categoria": "Casa"
+    },
+    {
+      "id": 50,
+      "nome": "Organizador de Gavetas",
+      "descricao": "Organizador modular de tecido com 24 nichos, ideal para roupas íntimas ou meias.",
+      "preco": 29.9,
+      "categoria": "Casa"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+<h1>Lista de Personagens</h1>
+<!-- {{resultado() | json}} -->
+@for(r of resultado(); track $index){
+    <ul> 
+        <h2>Personagem {{r.name}} - <a [routerLink]="['/detalhes', r.id]">Link dos detalhes</a></h2>
+        <li>Id - {{r.id}}</li>
+        <li>Nome - {{r.name}}</li>
+        <li>Status - {{r.status}}</li>
+        <li>Espécie - {{r.species}}</li>
+        <li>Tipo - {{r.type}}</li>
+        <h4>Origem</h4>
+        <li>Nome - {{r.origin.name}}</li>
+        <li>Url - {{r.origin.url}}</li>
+        <h4>Local</h4>
+        <li>Nome - {{r.location.name}}</li>
+        <li>Url - {{r.location.url}}</li>
+        <li>Imagem - {{r.image}}</li>
+        <h4>Episódios</h4>
+        @for(e of r.episode; track $index){
+            <li>{{e}}</li>
+        }
+        <li>Url - {{r.url}}</li>
+        <li>Criação - {{r.created}}</li><br>
+    </ul>
+}

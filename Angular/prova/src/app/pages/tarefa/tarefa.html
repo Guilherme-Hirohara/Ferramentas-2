@@ -1,0 +1,19 @@
+
+<h1>Tarefa</h1>
+<form [formGroup]="form" (ngSubmit)="adicionar()">
+    <div style="display: flex; flex-direction: column;">
+        <label>Titulo</label>
+        <input type="text" pInputText formControlName='titulo'>
+        <label>Descrição</label>
+        <input type="text" pInputText formControlName='descricao'> 
+        <label>Prioridade</label>
+        <p-select [options]="prioridade" optionLabel="nivel" formControlName="prioridade"></p-select>
+        <label>Data limite</label>
+        <p-date-picker formControlName="data" dateFormat="dd/mm/yy"></p-date-picker>
+    </div>
+    @if(form.invalid){
+        <p>Formulario invalido</p>
+    }
+    <p-button type="submit">Adicionar</p-button>
+</form>
+<p-button [routerLink]="['/lista']">Lista de Tarefas</p-button>

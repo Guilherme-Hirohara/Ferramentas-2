@@ -1,0 +1,22 @@
+<p-table [value]="itemTarefa()" selectionMode="single" [(selection)]="tarefaSelecionada">
+    <ng-template #header>
+        <tr>
+            <th>Id</th>
+            <th>Titulo</th>
+            <th>Descricao</th>
+            <th>Prioridade</th>
+            <th>Data Limite</th>
+            <th>Remover</th>
+        </tr>
+    </ng-template>
+    <ng-template let-item #body >
+        <tr [pSelectableRow]="item">
+            <td>{{item.id}}</td>
+            <td>{{item.titulo}}</td>
+            <td>{{item.descricao}}</td>
+            <td>{{item.prioridade.nivel}}</td>
+            <td>{{item.data | date}}</td>
+            <td><p-button (onClick)="remover(item.id)">Remover</p-button></td>
+        </tr>
+    </ng-template>
+</p-table>

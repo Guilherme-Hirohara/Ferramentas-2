@@ -1,0 +1,34 @@
+<h3>Tabela</h3>
+<table> 
+    <tr>
+        <th>Código</th>
+        <th style="width: 50%;">Cliente</th>
+        <th>Data</th>
+        <th>Produtos</th>
+    </tr>
+    @for(v of vendas(); track v.codigo){
+        <tr id="formato-tabela">    
+            <td>{{v.codigo}}</td>
+            <td>{{v.cliente}}</td>
+            <td>{{v.data}}</td>
+            <td>@for(i of v.itens; track i.codigo_produto){
+                    <tr>
+                        <th>Códido do produto</th>
+                        <th>Nome do produto</th>
+                        <th>Preço</th>
+                        <th>Quantidade</th>
+                        <th>Total</th>
+                    </tr>
+                    <tr>
+                        <td>{{i.codigo_produto}}</td>
+                        <td>{{i.nome_produto}}</td>
+                        <td>{{i.preco}}</td>
+                        <td>{{i.quantidade}}</td>
+                        <td>{{calcularTotal(i.preco, i.quantidade)}}</td>
+                    </tr>
+            }
+            </td>
+        </tr>
+        }
+</table>
+

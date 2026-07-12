@@ -1,0 +1,9 @@
+<h1>Http client</h1>
+<router-outlet />
+
+<ol>
+  @for(post of post(); track post.id){
+    <li><a routerLink="/pagina">{{post.title}}</a></li>
+  }
+</ol>
+

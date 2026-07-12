@@ -1,0 +1,10 @@
+button{
+    background-color: aqua;
+    border-radius: 1px;
+    padding: 10px; 
+    border-width: 1px;
+}
+
+button:hover{
+    background-color: aliceblue;
+}

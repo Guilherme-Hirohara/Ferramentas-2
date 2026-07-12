@@ -1,0 +1,32 @@
+table{
+    width: 100%;
+}
+
+td{
+    text-align: center;
+    border-color: black;
+    border-width: 1px;
+    border-style: solid;
+}
+
+th{
+    text-align: center;
+    border-color: black;
+    border-width: 1px;
+    border-style: solid;
+}
+
+.tabela_produto{
+    padding: 10px;  
+}
+
+table{
+    border-collapse: collapse;
+    width: auto;
+    padding: 10px;
+}
+
+
+*{
+    font-family: 'Courier New', Courier, monospace;
+}

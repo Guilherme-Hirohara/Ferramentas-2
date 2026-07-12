@@ -1,0 +1,27 @@
+<!-- Interpolação -->
+<h1>{{ titulo }}</h1>
+<h2>{{ getSubTitulo() }}</h2>
+
+<ol>
+  <li *ngFor="let item of nomes">{{item}}</li>
+</ol>
+
+<ol>
+  @for (item of nomes; track item; let i = $index){
+    <li (click)="remover(i)">{{item}}</li>
+  }@empty {
+    <p>Nenhum elemento</p>
+  }
+</ol>
+
+<p><strong>Valor</strong>{{valor}}</p>
+
+<button (click)="exibir(10)"> Clique </button>
+
+<button (click)="adicionar()">Adicionar</button>
+
+<button (click) ="removerUltimo()">Remover ultimo</button>
+<button (click) ="removerPrimeiro()">Remover Primeiro</button>
+
+
+<router-outlet />

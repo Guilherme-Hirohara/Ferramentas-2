@@ -1,0 +1,8 @@
+#div-principal{
+    display: flex;
+    justify-content: center;
+}
+
+input{
+    margin: 10px; 
+}

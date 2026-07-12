@@ -1,0 +1,35 @@
+<p>template-form works!</p>
+
+<form #f="ngForm" (ngSubmit)="salvar(f)">  <!--#f: seria a variável criada, ngForm: é o conteúdo do formulário, ngSubmit: é a ação de submit, salvar(f):
+                                            é a função criada e puxada do template-form.ts-->
+    <div>
+        <!--[(ngModel)]="nome": significa que você está pegando a variável nome, ela serve para vincular a variavel no .ts e no html. 
+            Requides minlength: quantidade minima de letras-->
+        Nome: <input type="text" [(ngModel)]="pessoa.nome" name="nome" #nomeInput="ngModel" required minlength="3"/>  
+        <p>
+                <!--touched -> se o input foi tocado, dirty -> siginifica se ele está sujo-->
+            @if(nomeInput.errors?.['required'] && (nomeInput.touched || nomeInput.dirty)){  
+                <p>Nome é obrigatório</p>
+            } 
+            @if(nomeInput.errors?.['minlength']){ 
+                <p>O nome deve ser maior que 3 caracteres</p>
+            } 
+                                                        <!--Isso mostra os erros do input, 
+                                                        OBS: ? singifica que se for verdade ele continua o processo se não for ele n roda
+                                                        Desta forma, @if serve para fazer um if caso o nomeInput, ou seja, a variável criada tenha erro
+                                                        Assim quando o erro realizado for feito o html entra nesta condição-->
+        </p>
+    </div>
+
+    <div> 
+        Email:<input type="text" #emailInput="ngModel" [(ngModel)]="pessoa.email" name="email" required minlength="5"/>
+        @if (emailInput.errors?.['required']&&emailInput.touched){
+            <p>Email obrigatório</p>
+        }
+        @if(emailInput.errors?.['minlength']){
+            <p>Email deve possuir mais que 5 caracteres</p>
+        }
+    </div>
+
+    <button type="submit" [disabled]="f.invalid">Salvar</button> 
+</form>

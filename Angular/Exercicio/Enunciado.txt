@@ -1,0 +1,91 @@
+====================================================================
+GUIA DO PROJETO ANGULAR: EXPLORADOR DE PERSONAGENS (RICK AND MORTY)
+====================================================================
+
+OBJETIVO DO PROJETO:
+Criar uma aplicação web com duas páginas utilizando Angular. A aplicação 
+irá consumir uma API pública em formato JSON, utilizando rotas com 
+parâmetros, formulários tipados (Typed Forms) e controle de inscrições 
+(subscribe/unsubscribe). Não haverá uso de banco de dados local.
+
+CONCEITOS APLICADOS:
+- JSON (Consumo de API externa)
+- Typed Forms (Barra de busca)
+- Routes e Parâmetros (Navegação entre páginas)
+- Subscribe / Unsubscribe (Gerenciamento de requisições e memória)
+
+--------------------------------------------------------------------
+1. PREPARAÇÃO DO AMBIENTE
+--------------------------------------------------------------------
+No terminal, execute os seguintes comandos para criar a base do projeto:
+
+1. Criar o projeto: 
+   ng new explorador-app
+
+2. Criar as duas páginas (componentes):
+   ng generate component pages/lista
+   ng generate component pages/detalhes
+
+3. Criar o serviço de API:
+   ng generate service services/api
+
+* Lembrete: Importe o 'HttpClientModule' no seu arquivo principal para 
+permitir as requisições web.
+
+--------------------------------------------------------------------
+2. ARQUITETURA DE ROTAS (Routes)
+--------------------------------------------------------------------
+Arquivo: app.routes.ts (ou app-routing.module.ts)
+
+Configure as rotas para apontar para os componentes criados.
+A rota de detalhes deve receber um ID dinâmico.
+
+Exemplo de configuração:
+[
+  { path: '', component: ListaComponent }, 
+  { path: 'detalhes/:id', component: DetalhesComponent }
+]
+
+--------------------------------------------------------------------
+3. SERVIÇO DE API (Consumo do JSON)
+--------------------------------------------------------------------
+Arquivo: api.service.ts
+
+Utilize o HttpClient para buscar os dados na API pública.
+API Recomendada: https://rickandmortyapi.com/api/character
+
+Métodos necessários no Serviço:
+1. buscarPersonagens(nome: string): Busca a lista, permitindo 
+   filtrar por nome.
+2. buscarPersonagemPorId(id: string): Retorna o JSON de apenas um 
+   personagem específico baseado no ID passado.
+
+--------------------------------------------------------------------
+4. PÁGINA 1: LISTA E BUSCA (ListaComponent)
+--------------------------------------------------------------------
+O que esta página deve fazer:
+- Ter um campo de input (texto) para o usuário digitar o nome.
+- Usar 'FormControl' (Typed Form) configurado como string para a busca.
+- Chamar o método do ApiService dando um '.subscribe()' para receber 
+  os dados (JSON) e salvar em uma variável de array.
+- Exibir a lista na tela usando *ngFor (ou @for).
+- Criar um link em cada item da lista que leve para a rota de detalhes,
+  passando o ID do personagem. Ex: /detalhes/1
+- No método 'ngOnDestroy()', dar '.unsubscribe()' na requisição da API
+  para evitar vazamento de memória.
+
+--------------------------------------------------------------------
+5. PÁGINA 2: DETALHES DO PERSONAGEM (DetalhesComponent)
+--------------------------------------------------------------------
+O que esta página deve fazer:
+- Injetar o 'ActivatedRoute' no construtor para conseguir ler a URL.
+- Dar um '.subscribe()' no 'paramMap' da rota para capturar o ':id'
+  que foi passado na URL.
+- Com o ID em mãos, chamar o ApiService (buscarPersonagemPorId) dando 
+  um '.subscribe()' para pegar os dados apenas daquele personagem.
+- Exibir as informações detalhadas na tela (Nome, Status, Espécie, Imagem).
+- No método 'ngOnDestroy()', dar '.unsubscribe()' na inscrição da rota.
+
+====================================================================
+FIM DO GUIA - BOM CÓDIGO!
+====================================================================

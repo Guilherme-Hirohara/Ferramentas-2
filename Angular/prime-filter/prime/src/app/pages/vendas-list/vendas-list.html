@@ -1,0 +1,70 @@
+<div>
+    <p-table [value]="(vendas$ | async)!" 
+    #dt
+    stripedRows 
+    [showCurrentPageReport]="true"
+    currentPageReportTemplate="Exibindo {first} a {last} de {totalRecords} vendas" 
+    [paginator]="true" 
+    [rows]="5" 
+    [tableStyle]="{ 'min-width': '50rem' }"
+    sortMode="multiple" 
+    [multiSortMeta]="[{field: 'cliente', order:1}, {field: 'codigo', order:-1}]"
+    [globalFilterFields]="['codigo', 'data', 'cliente']"
+    selectionMode="single"
+    [(selection)]="vendaSelecionada"
+    >
+    <!-- Realiza a ordenação já pronta de acordo com o modo da ordenação da tabela, neste caso está 
+    ordenado de forma multipla, por isso foi utilizado o multipleSort -->
+    <ng-template #caption>
+        <div class="flex items-center justify-between">
+                        <span class="text-xl font-bold">Lista Vendas</span>
+                    </div>
+                    <div class="flex">
+                        <p-iconfield iconPosition="left" class="ml-auto">
+                            <p-inputicon>
+                                <i class="pi pi-search"></i>
+                            </p-inputicon>
+                            <input pInputText type="text" (input)="dt.filterGlobal($event.target.value, 'contains')" placeholder="Search keyword" />
+                        </p-iconfield>
+                    </div>
+                </ng-template>
+                
+                <ng-template #header>
+                    <tr> 
+                        <th pSortableColumn="codigo">
+                            Codigo 
+                            <p-sortIcon field="codigo"/>
+                        </th>
+                        <th pSortableColumn="data">
+                            Data 
+                            <p-sortIcon field="data"/>
+                        </th>
+                        <th pSortableColumn="cliente">
+                            Cliente 
+                            <p-sortIcon field="cliente"/>
+                        </th>
+                    </tr>
+                    <tr>
+                        <th>
+                            <p-columnFilter type="text" field="codigo" placeholder="Escreva o codigo" ariaLabel="Filtro codigo" filterOn="input"></p-columnFilter>
+                        </th>
+                        <th>
+                            <p-columnFilter type="text" field="data" placeholder="Escreva a data" ariaLabel="Filtro data" filterOn="input"></p-columnFilter>
+                        </th>
+                        <th>
+                            <p-columnFilter type="text" field="cliente" placeholder="Escreva o nome do cliente" ariaLabel="Filtro cliente" filterOn="input"></p-columnFilter>
+                        </th>
+                    </tr>
+        </ng-template>
+        <ng-template #body let-venda>
+            <tr [pSelectableRow]="venda">
+                <td>{{venda.codigo}}</td>
+                <td>{{venda.data | date: 'dd/MM/yyyy'}}</td>
+                <td>{{venda.cliente}}</td>
+            </tr>
+        </ng-template>
+    </p-table>
+</div>
+
+<p-button (click)="mostrarProduto()">Mostrar Venda Selecionada</p-button> 
+
